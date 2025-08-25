@@ -3,7 +3,7 @@ pipeline {
 
     environment {
         // IP of the WSL instance where Nexus is running
-        REGISTRY_HOST = "172.18.196.94:7000"
+        REGISTRY_HOST = "172.18.196.94:7001"
         IMAGE_NAME    = "${REGISTRY_HOST}/demo-app"
         TAG           = "${BUILD_NUMBER}"
     }
